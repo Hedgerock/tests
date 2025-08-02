@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: reactive_tests
+
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5434/postgres
+    username: reactor
+    password: reactor
+  flyway:
+    url: jdbc:postgresql://localhost:5434/postgres
+    user: reactor
+    password: reactor
+    locations: classpath:db/migration
+server:
+  port: 8085

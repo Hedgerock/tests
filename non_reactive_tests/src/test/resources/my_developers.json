@@ -1,0 +1,20 @@
+[
+  {
+    "firstName": "hedgerock",
+    "lastName": "testovich",
+    "email": "hedgerock@gmail.com",
+    "speciality": "Java"
+  },
+  {
+    "firstName": "slayzer",
+    "lastName": "testovich",
+    "email": "slayzer@gmail.com",
+    "speciality": "Java"
+  },
+  {
+    "firstName": "thexacki",
+    "lastName": "testovich",
+    "email": "thexacki@gmail.com",
+    "speciality": "JavaScript"
+  }
+]
